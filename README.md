@@ -1,3 +1,6 @@
+# This repo was moved
+You can now find it at [Codeberg](https://codeberg.org/Defective/ts-data-toolkit).  
+This repo will be removed from GitHub soon.  
 # Transport Stream data toolkit
 [![No Maintenance Intended](http://unmaintained.tech/badge.svg)](http://unmaintained.tech/)  
 This repository contains a set of tools for extracting and parsing Electronic Program Guide (EPG) and Teletext data from Transport Stream (.ts) files.
